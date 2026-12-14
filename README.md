@@ -10,7 +10,9 @@ git log -1 --format=%s | outloud
 make test && outloud "tests pass" || outloud "something broke"
 ```
 
-Want to hear it first? [Play the demo](demo.mp4) (15 seconds).
+This is what it sounds like (turn the sound on):
+
+https://github.com/user-attachments/assets/b02021f4-6792-4e03-ad79-19742ed5996e
 
 ## Install
 
