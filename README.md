@@ -10,7 +10,7 @@ git log -1 --format=%s | outloud
 make test && outloud "tests pass" || outloud "something broke"
 ```
 
-Want to hear it first? Play [demo.wav](demo.wav).
+Want to hear it first? [Play the demo](demo.mp4) (15 seconds).
 
 ## Install
 
